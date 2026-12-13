@@ -42,10 +42,10 @@ const Dashboard = () => {
                 </div>
 
                 <section className='grid grid-cols-2 lg:grid-cols-4 gap-2.5 lg:gap-5 mb-5.5'>
-                    <StatCard icon={faUserGroup} label='Total employees' value={employees.length} caption='Accross the organization'/>
-                    <StatCard icon={faCheck} label='Active' value={employees.filter(e => e.status === 'active').length} caption='93% of all employees'/>
-                    <StatCard icon={faMinus} label='Inactive' value={employees.filter(e => e.status === 'inactive').length} caption='Accross the organization'/>
-                    <StatCard icon={faBuilding} label='Department' value={departments.length} caption='Accross the organization'/>
+                    <StatCard icon={faUserGroup} label='Total employees' value={employees.length}/>
+                    <StatCard icon={faCheck} label='Active' value={employees.filter(e => e.status === 'active').length} />
+                    <StatCard icon={faMinus} label='Inactive' value={employees.filter(e => e.status === 'inactive').length} />
+                    <StatCard icon={faBuilding} label='Department' value={departments.length}/>
                 </section>
                 <RecentlyAddedEmployees/>
             </main>

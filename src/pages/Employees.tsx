@@ -13,7 +13,7 @@ import SkeletonRow from '../components/SkeletonRow'
 import ErrorScreen from '../components/ErrorScreen'
 import { useState } from 'react'
 import ConfirmationModal from '../components/ConfirmationModal'
-import Pagination from '../components/Pagination'
+import Pagination from '../components/pagination'
 
 const PAGE_SIZE = 7
 

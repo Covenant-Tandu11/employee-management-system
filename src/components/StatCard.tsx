@@ -5,10 +5,9 @@ type StatCardProps = {
     label: string
     icon: IconDefinition
     value: number | string
-    caption: string
 }
 
-const StatCard = ({label, icon, value, caption}: StatCardProps) => {
+const StatCard = ({label, icon, value }: StatCardProps) => {
     return (
         <div className='group transition-all hover:border-border-hover hover:-translate-y-2 border border-border cursor-pointer bg-card p-3 lg:p-4.5 lg:h-35 w-full min-w-0 flex flex-col justify-between rounded-[14px]'>
             <div className='flex gap-2 items-center'>
@@ -18,7 +17,6 @@ const StatCard = ({label, icon, value, caption}: StatCardProps) => {
                 <span className='text-muted font-medium'>{label}</span>
             </div>
             <p className='font-bold text-2xl lg:text-4xl text-primary '>{value}</p>
-            <p className='hidden text-muted font-medium text-sm'>{caption}</p>
         </div>
     )
 }
