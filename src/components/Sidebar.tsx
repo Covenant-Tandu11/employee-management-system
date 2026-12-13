@@ -11,7 +11,7 @@ const links = [
 
 const Sidebar = () => {
     return (
-        <aside className="h-screen bg-primary w-60 fixed top-0 left-0 flex flex-col justify-between p-4 text-white">
+        <aside className="lg:h-screen hidden bg-primary lg:w-60 lg:fixed lg:top-0 lg:left-0 lg:flex lg:flex-col lg:justify-between lg:p-4 lg:text-white">
             <div className='flex flex-col gap-13'>
                 <div className='flex gap-3 items-center justify-center'>
                     <FontAwesomeIcon className='bg-accent p-2 rounded-md ' icon={faUserGroup}/>
