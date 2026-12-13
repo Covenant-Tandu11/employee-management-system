@@ -204,11 +204,10 @@ const Employees = () => {
                 )}
             </div>
 
-            {isOpen && (
+            {isOpen && selectedEmployeeId && (
                 <ConfirmationModal
-                    isOpen={isOpen}
+                    id={selectedEmployeeId}
                     onClose={() => setIsOpen(false)}
-                    employeeId={selectedEmployeeId}
                 />
             )}
         </div>

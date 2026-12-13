@@ -9,7 +9,13 @@ const links = [
     { to: '/addEmployees', label: 'Add Employee', icon: faUserPlus },
 ]
 
-const Sidebar = () => {
+interface SidebarProps {
+    isOpen?: boolean
+    onClose?: () => void
+}
+
+const Sidebar = (props: SidebarProps) => {
+    void props
     return (
         <aside className="lg:h-screen hidden bg-primary lg:w-60 lg:fixed lg:top-0 lg:left-0 lg:flex lg:flex-col lg:justify-between lg:p-4 lg:text-white">
             <div className='flex flex-col gap-13'>
